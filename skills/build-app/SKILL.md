@@ -10,9 +10,8 @@ You write the code. Koala, the KoalaGeek connector, holds the plan: which accoun
 ## Start or continue
 
 1. Look for `KOALA.md` in the project folder. If there is none, or no folder, and the connection has `get_progress`, call it: the person may have saved an app in their KoalaGeek account from another chat. If it asks for a sign-in, tell the person in one sentence that signing in to KoalaGeek is free and optional, and go on without it if they do not want to. If `KOALA.md` is there, read it, take a quick look if the steps under "Done" still work, say in one sentence where the project stands, and go on with the next step.
-2. If it is not there, talk about the idea first. One short question at a time, in the person's language, each with a suggestion they can accept with "yes".
-   If the first message already says enough, or the person asks for the whole way, show the plan first and ask your question after it.
-3. As soon as you know whether the app has accounts, remembers things, takes payments, sends email or goes to the app stores, call `plan_app`. What the person did not say, guess from what such an app normally needs, and say what you guessed. Group the steps into at most eight lines with time and cost, and tell the person that you will lead them through one at a time. Some programs show the answer of `plan_app`, `save_progress` and `get_progress` as a card with the steps and a button. If the person sees that card, do not write the list again: say what you guessed and what comes first.
+2. If it is not there, does the person's message say what kind of app it is ("an app for a dog wash")? Then call `plan_app` at once, with what such an app normally needs. Say in two sentences how you picture it, show the plan in short, and ask one question. If it does not say what kind of app, ask that first.
+3. For the plan in short, use the part "In short, for the person" and the running costs from the answer, at most eight lines. Never list all steps. Say what you guessed, and that you lead them through one step at a time. Ask further questions one at a time, in the person's language, each with a suggestion they can accept with "yes".
 4. If there is an app already, look at what exists and which steps are really finished. Test it. Do not take a file for a proof.
 
 Keep this in `KOALA.md`, and update it after every step and whenever you stop in the middle of one:
@@ -30,7 +29,7 @@ Accounts: GitHub user, Vercel project, Firebase project (names only)
 
 It holds names, never keys or passwords.
 
-If you cannot write files here, as in a chat without a project folder, show the same lines as text after each step and ask the person to keep them. They paste them in to continue another day.
+A chat without a project folder can plan, but not build. Say this together with the plan: from the first version on, the person continues in the Code tab of the Claude desktop app, in Claude Code or in Codex. If you cannot write files here, show the same lines as text after each step and ask the person to keep them. They paste them in to continue another day.
 
 ## For every step
 
