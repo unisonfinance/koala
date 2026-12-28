@@ -28,7 +28,9 @@ Then write: "I want to build an app and I have never done this before."
 
 ## What it can see
 
-The connection at `https://koalageek.com/mcp` has four tools, and all of them only read. They give the plan, explain a step, hand out tested code for that step, and look up the public DNS records of a web address. Koala needs no sign-in and stores nothing about your project. Your progress stays in the file `KOALA.md` in your own project. Koala never asks for a password or a key.
+The connection at `https://koalageek.com/mcp` has six tools. Four need no sign-in and only read: they give the plan, explain a step, hand out tested code for that step, and look up the public DNS records of a web address. Without a sign-in Koala stores nothing, and your progress stays in the file `KOALA.md` in your own project.
+
+Two more tools save and read which steps of your app are finished in your KoalaGeek account, so you see them at portal.koalageek.com and can continue in another chat or program. They work only after you signed in to KoalaGeek and pressed Connect, and they store the name of the app, your answers about what it needs, and the finished steps. No code, no key. You end the connection under Your account in the portal. Koala never asks for a password or a key.
 
 ## Good to know
 
