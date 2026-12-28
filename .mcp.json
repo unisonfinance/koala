@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "koalageek": { "type": "http", "url": "https://koalageek.com/mcp" }
+  }
+}

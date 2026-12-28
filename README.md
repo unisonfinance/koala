@@ -1,0 +1,36 @@
+# KoalaGeek for Claude, ChatGPT and Codex
+
+Your AI writes the code. Koala gets it live.
+
+Koala is a project manager for people who have never built an app. It leads you and your AI from the idea to a finished app online, one step at a time: which accounts you need, in which order, where to click, which keys go where, and how to see that each step really works. Everything is set up in your own accounts.
+
+It covers GitHub, Vercel, Firebase, your own web address and its DNS, Amazon email and nightly backups, Stripe payments, a safety check for leaked keys, privacy pages, and the App Store and Google Play through Push200.
+
+## Install
+
+**Claude Code**
+
+```
+claude plugin marketplace add unisonfinance/koala
+claude plugin install koalageek@koalageek
+```
+
+**Codex**
+
+```
+codex plugin marketplace add unisonfinance/koala
+```
+
+**Claude on the web or in the desktop app, ChatGPT and other AI programs:** follow https://koalageek.com/ai , or add `https://koalageek.com/mcp` as a custom connector.
+
+Then write: "I want to build an app and I have never done this before."
+
+## What it can see
+
+The connection at `https://koalageek.com/mcp` has four tools, and all of them only read. They give the plan, explain a step, hand out tested code for that step, and look up the public DNS records of a web address. Koala needs no sign-in and stores nothing about your project. Your progress stays in the file `KOALA.md` in your own project. Koala never asks for a password or a key.
+
+## Good to know
+
+This is an early version and we are still testing it. KoalaGeek is not part of Anthropic, OpenAI or any of the services it explains.
+
+Privacy: https://portal.koalageek.com/privacy . Terms: https://portal.koalageek.com/terms . Help: contact@koalageek.com .

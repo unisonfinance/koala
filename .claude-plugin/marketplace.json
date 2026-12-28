@@ -1,0 +1,6 @@
+{
+  "name": "koalageek",
+  "description": "KoalaGeek, the project manager for people who have never built an app.",
+  "owner": { "name": "KoalaGeek", "url": "https://koalageek.com" },
+  "plugins": [{ "name": "koalageek", "source": "./", "description": "A project manager for people who have never built an app." }]
+}
