@@ -36,4 +36,4 @@ Two more tools save and read which steps of your app are finished in your KoalaG
 
 This is an early version and we are still testing it. KoalaGeek is not part of Anthropic, OpenAI or any of the services it explains.
 
-Privacy: https://portal.koalageek.com/privacy . Terms: https://portal.koalageek.com/terms . Help: contact@koalageek.com .
+Privacy: https://portal.koalageek.com/privacy . Terms: https://portal.koalageek.com/terms . Help: https://koalageek.com/help or contact@koalageek.com .
