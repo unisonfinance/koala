@@ -19,6 +19,7 @@ claude plugin install koalageek@koalageek
 
 ```
 codex plugin marketplace add unisonfinance/koala
+codex plugin add koalageek@koalageek
 ```
 
 **Claude on the web or in the desktop app, ChatGPT and other AI programs:** follow https://koalageek.com/ai , or add `https://koalageek.com/mcp` as a custom connector.
