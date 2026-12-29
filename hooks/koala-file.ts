@@ -1,4 +1,4 @@
-// Reads KOALA.md, the notes that the assistant keeps in the project. Everything in it is only shown as text.
+// Reads KOALA.md, the notes that the assistant keeps in the project. Everything in it is only shown as text. The answers about the app also go to plan_app, which gives the list of steps back.
 const ANSWERS = ['sign_in', 'saves_data', 'photos', 'sends_email', 'own_address', 'phone_later', 'business']
 const PAYMENTS = ['none', 'once', 'subscription']
 const PHONES = ['none', 'iphone', 'android', 'both']
