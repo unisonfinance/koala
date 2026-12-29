@@ -209,6 +209,7 @@ export const register: Register = on => {
         <Box gap="sm" flexWrap="wrap">
           <Button key="see" label="Show me my app" onPress={() => say($, 'Show me my app as it is now, so I can click through it.')} />
           <Button key="stuck" label="I am stuck" onPress={() => say($, 'I am stuck. Look at where we are, tell me in plain words what is wrong, and give me one thing to do.')} />
+          <Button key="live" label="Test my live app" onPress={() => say($, 'Test my live app with KoalaGeek: look at it from outside as a stranger, repair what is broken, and tell me in plain words what passed and what could not be tested. If nothing is online yet, just tell me.')} />
           <Button key="save" label="Save my progress" onPress={() => say($, 'Save my progress in my KoalaGeek account.')} />
         </Box>
         {known && (

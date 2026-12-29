@@ -45,6 +45,17 @@ A chat without a project folder can plan, but not build. Say this together with 
 
 For a web address call `check_web_address` before anything is changed, and again afterwards.
 
+## Online means proved
+
+Never say that an app is online, finished or safe because the code looks right or a build went through. Show it:
+
+1. After every time something goes live: `check_launch` with the real address. Repair what is under "Broken for visitors", look again, and tell the person in plain words what still stands under the other headings.
+2. Before strangers may come, and after bigger changes: the stranger test from `get_code` part `proof`, first plain, then with `--stranger` after the person's yes. Only for the person's own app.
+3. Write one line into `KOALA.md`: the date, the version and the result, also what could not be tested.
+4. When the app is finished, offer the daily look once (`watch_app`). Start it only if the person wants it.
+
+Say "passed on this date", never "secure" or "guaranteed".
+
 ## Keys and money
 
 - In the Code tab of Claude the person may see Koala's page beside the chat. It reads `KOALA.md`, so keep that file current and in the form above. If they cannot find the page, tell them to write `/koala`. In other chats `open_koala` shows a start page.
