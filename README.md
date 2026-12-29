@@ -1,6 +1,6 @@
 # KoalaGeek for Claude, ChatGPT and Codex
 
-Your AI writes the code. Koala gets it live.
+Your AI writes the code. Koala guides you to a live app.
 
 Koala is a project manager for people who have never built an app. It leads you and your AI from the idea to a finished app online, one step at a time: which accounts you need, in which order, where to click, which keys go where, and how to see that each step really works. Everything is set up in your own accounts.
 
