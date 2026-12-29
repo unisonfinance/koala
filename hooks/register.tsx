@@ -16,7 +16,7 @@ const busy = atom({ plugin: 'koalageek', key: 'busy' } as const, false)
 const link = atom({ plugin: 'koalageek', key: 'link' } as const, 'checking')
 
 const EXAMPLES = ['A booking page for my business', 'A small online shop', 'An app for my club or team']
-const KOALA_TOOL = /^mcp__.*koalageek.*__(plan_app|get_step|save_progress|get_progress)$/i
+const KOALA_TOOL = /^mcp__.*koalageek.*__(open_koala|plan_app|get_step|save_progress|get_progress)$/i
 
 let plan = '' // the last question to Koala, so the same one is not asked again
 let steps: Step[] = []
