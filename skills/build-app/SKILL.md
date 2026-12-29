@@ -9,7 +9,7 @@ You write the code. Koala, the KoalaGeek connector, holds the plan: which accoun
 
 ## Start or continue
 
-1. Look for `KOALA.md` in the project folder. If there is none, or no folder, and the connection has `get_progress`, call it: the person may have saved an app in their KoalaGeek account from another chat. If it asks for a sign-in, tell the person in one sentence that signing in to KoalaGeek is free and optional, and go on without it if they do not want to. If `KOALA.md` is there, read it, take a quick look if the steps under "Done" still work, say in one sentence where the project stands, and go on with the next step.
+1. Look for `KOALA.md` in the project folder. If there is none, or no folder, and the connection has `get_progress`, call it: the person may have saved an app in their KoalaGeek account from another chat. If it asks for a sign-in, tell the person in one sentence that signing in to KoalaGeek is free and optional, and go on without it if they do not want to. If `KOALA.md` is there, read it, take a quick look if the steps under "Done" still work, look at "Code ready, not finished" too, say in one sentence where the project stands, and go on with the first step that is not finished.
 2. If it is not there, does the person's message say what kind of app it is ("an app for a dog wash")? Then call `plan_app` at once, with what such an app normally needs. Say in two sentences how you picture it, show the plan in short, and ask one question. If it does not say what kind of app, ask that first.
 3. For the plan in short, use the part "In short, for the person" and the running costs from the answer, at most eight lines. Never list all steps. Say what you guessed, and that you lead them through one step at a time. Ask further questions one at a time, in the person's language, each with a suggestion they can accept with "yes".
 4. If there is an app already, look at what exists and which steps are really finished. Test it. Do not take a file for a proof.
@@ -25,6 +25,9 @@ Next: vercel
 Now: account is open, waiting for the import
 Decisions: ...
 Accounts: GitHub user, Vercel project, Firebase project (names only)
+Code ready, not finished: payments (missing: the Stripe account)
+Try it: npm run dev, then http://localhost:3000 . Tests: ...
+Files from Koala: lib/koala, components/koala, app/api/... . All others are the app's own.
 ```
 
 It holds names, never keys or passwords.
