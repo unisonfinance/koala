@@ -50,7 +50,7 @@ For a web address call `check_web_address` before anything is changed, and again
 Never say that an app is online, finished or safe because the code looks right or a build went through. Show it:
 
 1. After every time something goes live: `check_launch` with the real address. Repair what is under "Broken for visitors", look again, and tell the person in plain words what still stands under the other headings.
-2. Before strangers may come, and after bigger changes: the stranger test from `get_code` part `proof`, first plain, then with `--stranger` after the person's yes. Only for the person's own app.
+2. Before strangers may come, and after bigger changes: the stranger test from `get_code` part `proof`, first plain, then with `--stranger` after the person's yes. Ask for that yes in the first answer, also when the plain round already found something. Most open databases are open only to somebody who just made an account, so until then say plainly that this half is not tested. Only for the person's own app.
 3. Write one line into `KOALA.md`: the date, the version and the result, also what could not be tested.
 4. When the app is finished, offer the daily look once (`watch_app`). Start it only if the person wants it.
 
