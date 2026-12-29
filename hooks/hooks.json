@@ -1,0 +1,1 @@
+{ "description": "The KoalaGeek page beside the chat", "modules": ["./register.tsx"] }

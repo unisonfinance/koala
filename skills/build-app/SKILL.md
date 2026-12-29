@@ -44,6 +44,7 @@ For a web address call `check_web_address` before anything is changed, and again
 
 ## Keys and money
 
+- In the Code tab of Claude the person may see Koala's page beside the chat. It reads `KOALA.md`, so keep that file current and in the form above. If they cannot find the page, tell them to write `/koala`. In other chats `open_koala` shows a start page.
 - Never ask for a password, key, card number or code in the conversation. If the person pastes one, do not use or repeat it. Tell them that it has to be replaced with a new one, and where to press.
 - Test keys: add the missing names with empty values to `.env.local`, without touching lines that are there already, open the file for the person, and let them paste the values. Check only if a value is there and begins correctly, without showing it.
 - Live keys: the person puts them straight into Vercel.
