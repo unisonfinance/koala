@@ -19,6 +19,7 @@ const EXAMPLES = ['A booking page for my business', 'A small online shop', 'An a
 const KOALA_TOOL = /^mcp__.*koalageek.*__(open_koala|plan_app|get_step|save_progress|get_progress)$/i
 
 let plan = '' // the last question to Koala, so the same one is not asked again
+let round = 0 // a slow answer to an older question must not replace a newer one
 let steps: Step[] = []
 
 function open($: EngineInterface) {
@@ -35,13 +36,16 @@ async function look($: EngineInterface): Promise<boolean> {
     return false
   }
   const notes = readNotes(String(file))
+  const question = JSON.stringify(notes.answers)
+  // The steps of another plan must not lead anywhere, so they go before Koala is asked.
+  if (question !== plan) steps = []
   // First show what the file says, then ask for the list. Without internet the page still shows the file.
   await update($, project, () => ({ found: true, name: notes.name, idea: notes.idea, done: notes.done, next: notes.next, now: notes.now, steps }))
-  const question = JSON.stringify(notes.answers)
-  if (question !== plan || steps.length === 0) {
+  if (steps.length === 0) {
+    plan = question
+    const mine = ++round
     const fresh = await listOfSteps($, notes.answers)
-    if (fresh.length > 0) {
-      plan = question
+    if (fresh.length > 0 && mine === round) {
       steps = fresh
       await update($, project, old => ({ ...old, steps: fresh }))
     }
@@ -73,7 +77,11 @@ async function say($: EngineInterface, text: string) {
   void $.prompt.submit({ text, asUser: true })
 }
 
-const stepWords = (s: Step) => `Let's do this step with Koala now: ${s.title} (${s.id}).`
+// What a button says in the chat is written here and never comes from outside. A step this list does not know is asked for in general words.
+const WORDS: Record<string, string> = {
+  idea: 'agree what the app is', first_version: 'build a first version on this computer', github: 'keep the code safe on GitHub', vercel: 'put it online with Vercel', database: 'give it a memory with Firebase', sign_in: 'build the sign-in', photos: 'store photos and files', admin: 'build my own admin area', domain: 'connect my own web address', aws: 'open an Amazon account', email: 'send email from my own address', backup: 'make a backup every night', payments: 'take payments with Stripe in test mode', safety: 'do the safety check', legal: 'write the privacy page, terms and contact', real_money: 'switch on real payments', launch: 'open the doors', store_accounts: 'open the app store accounts', phone_app: 'turn it into a phone app', stores: 'send it to the app stores', after: 'look after the app',
+}
+const stepWords = (s: Step) => (Object.hasOwn(WORDS, s.id) ? `Let's do this step with Koala now: ${WORDS[s.id]} (${s.id}).` : "Let's do the next step of my app with Koala now.")
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
@@ -142,6 +150,7 @@ export const register: Register = on => {
         {state === 'off' && <Button key="again" label="Try again" onPress={async () => {
           await update($, link, () => 'checking')
           plan = ''
+          steps = []
           await look($)
         }} />}
       </Box>
