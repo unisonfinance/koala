@@ -6,7 +6,7 @@ Vercel is the computer on the internet where the app runs. After this, every sav
 2. Ask which accounts and projects are there already, and say the name of the team and the project before you make or change one.
 3. You can do the points about vercel.com/new for the person. Offer it: "Shall I make the Vercel project for you?" After the yes, and after the person approved "npx vercel login" in the browser: "npx vercel link --yes --project THE-NAME" makes the project and joins it to the GitHub repository. It also writes a file .env.local and changes .gitignore: look that your own lines are still there. Settings that are not secret go in with "npx vercel env add NAME production --no-sensitive --yes", the value over standard input. Then push, and look with "npx vercel ls" until it says Ready. Secret keys stay with the person, in the browser.
 4. One Vercel project for the whole app: website, customer area and admin area. No second project.
-5. If the build fails, read the log, repair the code and push again.
+5. If the build fails, read the log, repair the code and push again. If the build is right but an address answers 500, the reason stands in "npx vercel logs --environment production --since 10m --expand".
 6. Write down the project name and the address ending in vercel.app in KOALA.md.
 
 ## It is finished when
