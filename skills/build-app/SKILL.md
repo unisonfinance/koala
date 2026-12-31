@@ -37,7 +37,7 @@ A chat without a project folder can plan, but not build. Say this together with 
 
 ## For every step
 
-1. Call `get_step` with the same plan answers. Take links, buttons and names of keys from there, because company pages change.
+1. Read `steps/<id of the step>.md` in the folder of this skill. That is your own work in this step, what proves it, and what to be careful with. The files are written for an app that has everything: leave out what this app does not need. Then call `get_step` with the same plan answers for what changes: the person's clicks, links, names of buttons and keys, and costs.
 2. Say in one sentence what this step is for and what it costs. If the step has "Ready-made code", call `get_code` for each part it names and use those files. Do not write these parts anew.
 3. Do everything that you can do yourself. Ask the person only for what only they can do.
 4. Give the person **one thing to do at a time**, with its link, for example: "Open this page and press the green button. Tell me when you see your project's name." Wait for the answer. If you can open the page in their browser, offer it.
