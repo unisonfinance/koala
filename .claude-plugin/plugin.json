@@ -1,7 +1,7 @@
 {
   "name": "koalageek",
   "displayName": "KoalaGeek",
-  "version": "1.6.1",
+  "version": "1.7.0",
   "description": "A project manager for people who have never built an app. Claude writes the code. Koala leads you from the idea to a finished app online, one step at a time: which accounts you need, where to click, which keys go where, and how to see that it works.",
   "author": {
     "name": "KoalaGeek",

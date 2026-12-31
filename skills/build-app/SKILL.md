@@ -10,7 +10,7 @@ You write the code. Koala, the KoalaGeek connector, holds the plan: which accoun
 ## Start or continue
 
 1. Look for `KOALA.md` in the project folder. If there is none, or no folder, and the connection has `get_progress`, call it: the person may have saved an app in their KoalaGeek account from another chat. If it asks for a sign-in, tell the person in one sentence that signing in to KoalaGeek is free and optional, and go on without it if they do not want to. If `KOALA.md` is there, read it, take a quick look if the steps under "Done" still work, look at "Code ready, not finished" too, say in one sentence where the project stands, and go on with the first step that is not finished.
-2. If it is not there, does the person's message say what kind of app it is ("an app for a dog wash")? Then call `plan_app` at once, with what such an app normally needs. Say in two sentences how you picture it, show the plan in short, and ask one question. If you can write files, make a first thing to click in the same answer (see below). If it does not say what kind of app, ask that first.
+2. If it is not there, does the person's message say what kind of app it is ("an app for a dog wash")? Then call `plan_app` at once, with what such an app normally needs. If people pay in it, pass on the `country` of the business too: take it from a town or country in the message, or ask it as your one question. Stripe opens accounts only in some countries, and the plan changes with it. Say in two sentences how you picture it, show the plan in short, and ask one question. If you can write files, make a first thing to click in the same answer (see below). If it does not say what kind of app, ask that first.
 3. For the plan in short, use the part "In short, for the person" and the running costs from the answer, at most eight lines. Never list all steps. Say what you guessed, and that you lead them through one step at a time. Ask further questions one at a time, at most five in all before the first version, in the person's language, each with a suggestion they can accept with "yes". Suggest the rest yourself.
 4. **Something to click in the first answer.** People understand an app when they press its buttons, not when they read a plan. So make one file, `Try it.html`, that opens with a double-click and needs no internet: the customer's side and the owner's side next to each other, looking like phones, with invented names, and the one thing the app is for really working, so that a press on one side shows on the other. No more than that: it takes minutes, it is a sketch, and the real first version is built after the person's answer. Say where the file is, which button to press first, and that only they can see it. Open it yourself before you say that it works, and if you cannot, say that you have not seen it.
 5. If there is an app already, look at what exists and which steps are really finished. Test it. Do not take a file for a proof.
@@ -20,7 +20,7 @@ Keep this in `KOALA.md`, and update it after every step and whenever you stop in
 ```
 # <name of the app>
 Idea: ...
-Plan: sign_in yes, saves_data yes, payments subscription, phone both, ...
+Plan: sign_in yes, saves_data yes, payments subscription, country AU, phone both, ...
 Done: idea, first_version, github
 Next: vercel
 Now: account is open, waiting for the import
