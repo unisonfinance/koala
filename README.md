@@ -34,11 +34,11 @@ In chats with Claude and ChatGPT, write "Open KoalaGeek" to see Koala's start pa
 
 ## What it can see
 
-The connection at `https://koalageek.com/mcp` has nine tools. Six need no sign-in and only read: they open the start page, give the plan, explain a step, hand out tested code for that step, look up the public DNS records of a web address, and open a finished website from outside to see what a stranger gets there. The page beside the chat reads `KOALA.md` in your project, and sends only your plan answers and the finished steps to get the list of steps. Without a sign-in Koala stores nothing, and your progress stays in the file `KOALA.md` in your own project.
+The connection at `https://koalageek.com/mcp` has eleven tools. Eight need no sign-in. One of them, `report_result`, adds one to a few numbers about the steps and keeps nothing else. One, `repair_app`, looks at a finished app that broke. The other six only read: they open the start page, give the plan, explain a step, hand out tested code for that step, look up the public DNS records of a web address, and open a finished website from outside to see what a stranger gets there. The page beside the chat reads `KOALA.md` in your project, and sends only your plan answers and the finished steps to get the list of steps. Without a sign-in Koala stores nothing, and your progress stays in the file `KOALA.md` in your own project.
 
 Two more tools save and read which steps of your app are finished in your KoalaGeek account, so you see them at portal.koalageek.com and can continue in another chat or program. They work only after you signed in to KoalaGeek and pressed Connect, and they store the name of the app, your answers about what it needs, and the finished steps. No code, no key, no decisions and no half-finished work: those stay in `KOALA.md`, which your AI can only write if it has a folder to write in. Every AI program you connect sees the whole list. You end the connection under Your account in the portal. Koala never asks for a password or a key.
 
-The last one starts or ends a daily look at your own finished website. Koala then emails you when visitors no longer get in. For that it stores the web address and what the last look showed. It needs the same sign-in, and a small file on the website that shows it is yours.
+The last one starts or ends an hourly look at your own finished website. Koala then emails you when something is broken. For that it stores the web address and what the last look showed. It needs the same sign-in, and a small file on the website that shows it is yours.
 
 ## Good to know
 

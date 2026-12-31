@@ -22,6 +22,7 @@ Keep this in `KOALA.md`, and update it after every step and whenever you stop in
 Idea: ...
 Plan: sign_in yes, saves_data yes, payments subscription, country AU, phone both, ...
 Done: idea, first_version, github
+Live at: https://... (as soon as it is online)
 Next: vercel
 Now: account is open, waiting for the import
 Decisions: ...
@@ -46,7 +47,18 @@ A chat without a project folder can plan, but not build. Say this together with 
 
 For a web address call `check_web_address` before anything is changed, and again afterwards.
 
+## When a finished app broke
+
+Call `repair_app` first, before you ask anything. It says what is broken from outside and inside, since when, and in which order to work. The address stands in `KOALA.md` under "Live at". Customers first: get back to the last working version, then repair the cause, then call `repair_app` again.
+
+## Koala learns from every build
+
+Call `report_result` when a step is finished, when something stops it, and when that is solved. It takes only words from fixed lists and keeps only numbers: no name, app, address or sentence. For a trouble it answers with what usually helps, and `get_step` shows what stopped others.
+
 ## Nobody gets stuck
+
+- Never say that a file or window is open before you checked it. Say what its title is. If the person sees something else, they paste nothing there.
+- Name a thing by the word on the button: "Press Create repository. A repository is the folder for your code."
 
 - If your program can show a task list, keep one: a few short steps in everyday words, the current one marked.
 - If it can ask with answers to press, ask that way, with your suggestion first. Pressing is easier than typing.
@@ -61,7 +73,7 @@ Never say that an app is online, finished or safe because the code looks right o
 1. After every time something goes live: `check_launch` with the real address. Repair what is under "Broken for visitors", look again, and tell the person in plain words what still stands under the other headings.
 2. Before strangers may come, and after bigger changes: the stranger test from `get_code` part `proof`, first plain, then with `--stranger` after the person's yes. Ask for that yes in the first answer, also when the plain round already found something. Rules that only ask "is somebody signed in?" let everybody in who just made an account, so until then say plainly that this half is not tested. It counts as finished only when the program says `Round 2 … DONE`. If it says `NOT DONE`, try it by hand with two test people. Only for the person's own app. Once real customers are in it, run `--stranger` only on a copy with a Firebase project of its own and invented people.
 3. Write one line into `KOALA.md`: the date, the version and the result, also what could not be tested.
-4. When the app is finished, offer the daily look once (`watch_app`). Start it only if the person wants it.
+4. When the app is finished, add the part `care` and offer once that Koala looks after it (`watch_app`, every hour). Start it only if the person wants it.
 
 Say "passed on this date", never "secure" or "guaranteed".
 
