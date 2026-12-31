@@ -2,7 +2,7 @@
 Some customers trust PayPal more than typing a card. It is a second way to pay, so do it after card payments work.
 
 ## What the AI does
-1. Koala has no ready-made code for PayPal. Say so. If the country is in Stripe's list, use Stripe's way and write no code for PayPal.
+1. Koala has no ready-made code for PayPal. Say so. If the country is in Stripe's list, use Stripe's way and write no code for PayPal. Write into KOALA.md which way it is, "PayPal through Stripe" or "PayPal on its own", because the live step depends on it.
 2. Otherwise read the pages of the day: https://developer.paypal.com/api/orders/v2/ and the guide for the JavaScript SDK v6. The server makes the order (POST /v2/checkout/orders) and takes the money (POST /v2/checkout/orders/ID/capture). The price comes from the server. Put the number of your own order into custom_id , and a fresh PayPal-Request-Id on each kind of call, the same one if a call is repeated.
 3. Paid is only a capture with the status COMPLETED and the right amount and currency. A refusal can also arrive with the answer 201. PENDING is not paid yet.
 4. Check each webhook with PayPal (POST /v1/notifications/verify-webhook-signature) with the Webhook ID and the event exactly as it came. Accept only SUCCESS, and expect the same event twice.

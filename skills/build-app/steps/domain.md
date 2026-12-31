@@ -2,7 +2,7 @@
 yourname.com looks like a real business, and email needs it too.
 
 ## What the AI does
-1. Look the address up first: where its DNS is, and which records are there now. Write the old records down in KOALA.md before anything changes, so they can be put back.
+1. Look the address up first: where its DNS is, and which records are there now. Koala shows only the most important records, not all of them. So before anything changes, the person takes a picture of the whole list on the DNS page, all pages of it, or saves it as a file if there is a button such as "Export". Keep it in the project folder. Then write each record that you change into KOALA.md, with its old value, so it can be put back.
 2. Change or delete only the records that stand in the way of the ones Vercel asks for, name each of them to the person first, and get a yes. Nothing is switched off or deleted "to be safe". Afterwards look the address up again and compare with the notes.
 3. If a website is there already, ask what it is before anything is changed. If it already goes to Vercel, the person looks in Vercel under Domains which project has it. It may be this app, and then nothing needs to be done, or another website that would go offline.
 4. Leave MX and TXT records alone. They belong to the person's email.
