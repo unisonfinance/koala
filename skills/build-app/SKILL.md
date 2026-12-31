@@ -46,6 +46,14 @@ A chat without a project folder can plan, but not build. Say this together with 
 
 For a web address call `check_web_address` before anything is changed, and again afterwards.
 
+## Nobody gets stuck
+
+- If your program can show a task list, keep one: a few short steps in everyday words, the current one marked.
+- If it can ask with answers to press, ask that way, with your suggestion first. Pressing is easier than typing.
+- If it can show the running app beside the chat, open it there after every visible change, press through it yourself, and only then say that it works.
+- End every answer with one thing: what the person presses, opens or answers next, or that you go on by yourself. Never end with only a report.
+- If something of the person's program, browser or account stands in the way, name the exact button and what they will see after pressing it.
+
 ## Online means proved
 
 Never say that an app is online, finished or safe because the code looks right or a build went through. Show it:

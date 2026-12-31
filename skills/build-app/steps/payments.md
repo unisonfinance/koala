@@ -2,13 +2,14 @@
 Stripe takes the cards, so card numbers never touch your app. First everything is tried with pretend money.
 
 ## What the AI does
-1. First decide with the ready-made part what is sold: something a person has from then on, or something that is paid each time anew, such as a booking or a cart. The second kind needs orders, or one payment would count for all.
-2. Use Stripe's own payment page (Checkout). Read prices from Stripe by lookup key, and never write them into the code. Then the owner can change a price without a programmer.
-3. Work out the amount on the server, never in the browser.
-4. The webhook, not the "thank you" page, decides that something is paid. Check its signature with the raw body, expect the same event twice and in the wrong order, and ask Stripe again before giving anything out.
-5. With some ways of paying the money comes days later, so look at payment_status and not only at "completed".
-6. The order that works: account, keys into .env.local, products, then the code. The webhook needs an address on the internet, so make it for the vercel.app address or the own address, and put its key and the secret key into Vercel for Production, as long as only test keys are used. Do not use the address of a try-out (Preview): Vercel usually asks for a sign-in there, and Stripe is turned away. To try it on this computer, Stripe's own tool does it: stripe listen --forward-to localhost:3000/api/stripe .
-7. If the webhook page asks for "Thin" or "Snapshot", choose "Snapshot", unless the code was written for thin events.
+1. Say in one sentence which account fits: somebody who sells only their own things needs a normal Stripe account and no Stripe Connect. Connect is for apps where the money of one customer is shared with other sellers. If that is so here, set sellers to true in the plan first, because it changes this step.
+2. First decide with the ready-made part what is sold: something a person has from then on, or something that is paid each time anew, such as a booking or a cart. The second kind needs orders, or one payment would count for all.
+3. Use Stripe's own payment page (Checkout). Read prices from Stripe by lookup key, and never write them into the code. Then the owner can change a price without a programmer.
+4. Work out the amount on the server, never in the browser.
+5. The webhook, not the "thank you" page, decides that something is paid. Check its signature with the raw body, expect the same event twice and in the wrong order, and ask Stripe again before giving anything out.
+6. With some ways of paying the money comes days later, so look at payment_status and not only at "completed".
+7. The order that works: account, keys into .env.local, products, then the code. The webhook needs an address on the internet, so make it for the vercel.app address or the own address, and put its key and the secret key into Vercel for Production, as long as only test keys are used. Do not use the address of a try-out (Preview): Vercel usually asks for a sign-in there, and Stripe is turned away. To try it on this computer, Stripe's own tool does it: stripe listen --forward-to localhost:3000/api/stripe .
+8. If the webhook page asks for "Thin" or "Snapshot", choose "Snapshot", unless the code was written for thin events.
 
 ## Ready-made code
 Tested code for this step comes from get_code. Use it and do not write these parts anew: "payments" (Stripe: payment page, webhook, and who has paid), "cart" (A cart: several things paid in one go (only for apps that sell goods)).
