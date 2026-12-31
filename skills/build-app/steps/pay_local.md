@@ -1,5 +1,5 @@
 # Take payments in Jamaica without Stripe
-Stripe opens no normal account for a business in Jamaica, so another company takes the cards. The rest of the app stays the same.
+Stripe opens no normal account for a business in Jamaica, so another company takes the payments. The rest of the app stays the same.
 
 ## What the AI does
 1. Do not use the ready-made part "payments": it is only for Stripe. Say that this part has to be written new and takes longer. Everything else (bookings, cart, sign-in, email) can stay.
@@ -15,7 +15,7 @@ Stripe opens no normal account for a business in Jamaica, so another company tak
 ## It is finished when
 1. With pretend money: a payment shows in the app as paid, with the right amount.
 2. A false message to the payment address of the app is refused.
-3. Closing the page in the middle charges nothing, and the time or the goods are free again.
+3. Closing the page in the middle charges nothing, and what was chosen can be bought again.
 4. Money given back shows in the app.
 
 ## Careful

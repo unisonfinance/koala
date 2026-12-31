@@ -12,7 +12,7 @@ Vercel is the computer on the internet where the app runs. After this, every sav
 8. Write down the project name and the address ending in vercel.app in KOALA.md.
 
 ## It is finished when
-1. The vercel.app address opens on the person's phone with its wifi switched off. The person tries this and says what they see.
+1. The vercel.app address opens on the person's phone with its wifi switched off. No phone? On a computer in another place, or the phone of somebody they know. The person tries this and says what they see.
 2. A small change that is pushed shows up there by itself.
 
 ## Careful
